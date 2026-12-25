@@ -1,0 +1,40 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+.container {
+    background: white;
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+h1 {
+    color: blue;
+}
+
+h2 {
+    font-size: 50px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkblue;
+}
+
+#laps {
+    font-size: 18px;
+}
